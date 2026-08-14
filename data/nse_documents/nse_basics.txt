@@ -1,0 +1,23 @@
+National Stock Exchange of India (NSE)
+
+The National Stock Exchange of India is one of the major stock exchanges in India.
+
+NSE provides a platform for buying and selling securities such as equities, exchange-traded funds, bonds and other financial instruments.
+
+NIFTY 50 is a major stock market index of the National Stock Exchange of India. It represents 50 large and liquid companies listed on the NSE across different sectors.
+
+The NIFTY 50 index is widely used as an indicator of the performance of the Indian equity market.
+
+NSE trading information can include stock price, opening price, closing price, high price, low price and trading volume.
+
+Stock price means the current market price at which a share is trading.
+
+Trading volume represents the number of shares traded during a particular period.
+
+Market capitalization is the total market value of a company's outstanding shares.
+
+A stock exchange provides infrastructure that enables buyers and sellers to trade securities.
+
+Investors should understand that market prices can change because of company performance, economic conditions, interest rates, news, market sentiment and other factors.
+
+The NSE AI Agent provides educational and informational responses and should not be considered a personalized financial adviser.
